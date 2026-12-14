@@ -3,7 +3,7 @@
 Implementasi SRS VolunteerHub v1.2 dengan **PHP murni + HTML/CSS + MySQL**, tanpa framework. Tema biru-putih minimalis, responsif.
 
 ## Cara menjalankan di XAMPP
-1. Salin folder `volunteerhub` ini ke `C:\xampp\htdocs\` (macOS/Linux: `htdocs` XAMPP).
+1. buat folder `volunteerhub` dan salin file-file yang tertera di repository ke foldernya, kemudian salin ke `C:\xampp\htdocs\` (macOS/Linux: `htdocs` XAMPP).
 2. Buka **XAMPP Control Panel**, klik **Start** pada **Apache** dan **MySQL**.
 3. Buka **http://localhost/volunteerhub/setup.php**, isi email/password admin, biarkan "data demo" tercentang bila ingin contoh data, klik **Pasang database**.
    Database `volunteerhub` dan semua tabel dibuat otomatis (bisa dilihat di phpMyAdmin).
